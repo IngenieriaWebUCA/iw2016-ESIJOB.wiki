@@ -1,10 +1,10 @@
-**Bienvenidos a la WIKI de ESIJOB**
+**Bienvenidos a la WIKI de ESIJOB**  
+![Logo_ESI](http://esingenieria.uca.es/wp-content/themes/esi-theme-v2/images/LogoESI.png)
 _________
 
 En esta wiki del proyecto, podemos encontrar los siguientes apartados:
-* Planificación del proyecto.
-* Requisitos de la aplicación.
-
+1. Planificación del proyecto.  
+2. Requisitos de la aplicación.  
 
 **Participantes:**
 * Adriano Muñoz, José Antonio
