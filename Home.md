@@ -2,7 +2,7 @@
 ![Logo_ESI](http://esingenieria.uca.es/wp-content/themes/esi-theme-v2/images/LogoESI.png)
 _________
 
-En esta wiki del proyecto, podemos encontrar los siguientes apartados:
+En esta wiki del proyecto, podemos encontrar los siguientes apartados:  
 1. Planificación del proyecto.  
 2. Requisitos de la aplicación.  
 
