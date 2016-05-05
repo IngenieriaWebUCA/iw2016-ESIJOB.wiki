@@ -3,7 +3,7 @@
 _________
 
 En esta wiki del proyecto, podemos encontrar los siguientes apartados:  
-1. [https://github.com/IngenieriaWebUCA/iw2016-ESIJOB/wiki/Apartado-1](Planificación)  
+1. [Planificación del proyecto](https://github.com/IngenieriaWebUCA/iw2016-ESIJOB/wiki/Apartado-1)  
 2. Requisitos de la aplicación.  
 
 **Participantes:**
