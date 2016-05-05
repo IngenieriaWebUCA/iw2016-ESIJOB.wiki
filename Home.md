@@ -3,8 +3,8 @@
 _________
 
 En esta wiki del proyecto, podemos encontrar los siguientes apartados:  
-1. [Planificación del proyecto](https://github.com/IngenieriaWebUCA/iw2016-ESIJOB/wiki/Apartado-1)  
-2. Requisitos de la aplicación.  
+1. [Planificación del proyecto](https://docs.google.com/document/d/1CB6BiS_Xd8wHIpMLZ9E_HrLgrHNoYiINbs_ZNXwQ2EA/edit?usp=sharing)  
+2. [Requisitos de la aplicación](https://docs.google.com/document/d/178K3hwEhNzVRooNFRLqTf58AIi4j5TMQemK1v-mufuc/edit?usp=sharing)  
 
 **Participantes:**
 * Adriano Muñoz, José Antonio
