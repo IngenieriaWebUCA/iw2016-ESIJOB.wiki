@@ -18,11 +18,11 @@
 **Hito 0:** Plan de proyecto (28 Abril)
 
 ## 1.3- Reuniones
-**Hito 0:**
+**30 de Abril:**
 * Determinar los roles que desempeñará cada uno.
-* Concretar qué reuniones se tendrán a lo largo del proyecto.
+* Concretar las reuniones se tendrán a lo largo del proyecto, sujeto a posibles cambios.
 
-**Hito 1:**
-* 
+**2 de Mayo:**
+* Primera versión de la base de datos.
 
 ## 1.4- Tecnologías usadas en el desarrollo del proyecto.
