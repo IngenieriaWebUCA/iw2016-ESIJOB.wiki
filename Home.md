@@ -2,9 +2,8 @@
 _________
 En esta wiki del proyecto, podemos encontrar los siguientes apartados:
 * Planificación del proyecto.
-* A.
-
-
+* Requisitos de la aplicación.
+_________
 **Participantes:**
 * Adriano Muñoz, José Antonio
 * Becerra Gallardo, Estefanía
