@@ -1,8 +1,8 @@
 **Bienvenidos a la WIKI de ESIJOB**
 _________
 En esta wiki del proyecto, podemos encontrar los siguientes apartados:
-* 1. Planificación del proyecto.
-* 2. A.
+* Planificación del proyecto.
+* A.
 
 
 **Participantes:**
