@@ -17,7 +17,8 @@ La documentación de este proyecto se encuentra en su totalidad en una [carpeta 
  6. [Documento de pruebas](https://docs.google.com/document/d/1WnLsMIihMrHupR9pZfK6KB3RxuhoiFdXya42HTcg4ps/edit#heading=h.xrbmohaz05eg)
  7. [Documento de implantación](https://docs.google.com/document/d/1oRUUUXOfc-tJYE5hWznARhstkvVha7e4KscHMUuQED8/edit#heading=h.xrbmohaz05eg)
 
-**Participantes:**
+**Participantes**
+En la realización del proyecto han colaborado:
 * Adriano Muñoz, José Antonio
 * Becerra Gallardo, Estefanía
 * Pastor Sánchez, Ana
