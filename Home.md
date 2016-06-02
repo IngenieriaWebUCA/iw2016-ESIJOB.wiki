@@ -1,8 +1,9 @@
-** Bienvenidos a la WIKI de ESIJOB**  
+**Bienvenidos a la WIKI de ESIJOB**
+
 ![Logo_ESI](http://esingenieria.uca.es/wp-content/themes/esi-theme-v2/images/LogoESI.png)
 _________
 
-** Introducción**
+**Introducción**
 
 El proyecto consiste en el desarrollo de una aplicación web a escala de gestión de ofertas de empleo y demandas, en este caso el nombre de la aplicación es ESIJOB. Para la construcción del proyecto se usará Java Enterprise Edition (JEE) y los frameworks Spring MVC e Hibernate JPA entre otras tecnologías. Se aplicarán asimismo, métodos, técnicas y herramientas de la Ingeniería Web. 
 
